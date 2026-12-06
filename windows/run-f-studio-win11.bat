@@ -13,7 +13,7 @@ if %errorlevel% neq 0 (
 
 if not exist "node_modules" (
     echo Dang cai dat thu vien lan dau...
-    call npm install
+    call npm install --legacy-peer-deps
 )
 
 echo Dang khoi dong may chu F-studio tai http://localhost:3000 ...

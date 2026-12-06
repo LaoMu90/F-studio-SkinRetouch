@@ -157,7 +157,7 @@ if %errorlevel% neq 0 (
 set "CSC_IDENTITY_AUTO_DISCOVERY=false"
 
 echo [1/4] Dang cai dat cac thu vien ung dung...
-call npm install
+call npm install --legacy-peer-deps
 if %errorlevel% neq 0 (
     echo [LOI] Khong the cai dat thu vien npm.
     pause
@@ -175,7 +175,7 @@ if %errorlevel% neq 0 (
 
 echo.
 echo [3/4] Dang cai dat Electron va trinh dong goi NSIS...
-call npm install --no-save electron electron-builder
+call npm install --no-save --legacy-peer-deps electron electron-builder
 if %errorlevel% neq 0 (
     echo [LOI] Khong the cai dat electron-builder.
     pause
