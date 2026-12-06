@@ -1,0 +1,8 @@
+{
+  "name": "Vela Studio",
+  "description": "Ứng dụng chỉnh sửa ảnh chân dung chuyên nghiệp tích hợp tự động làm mịn da tách tần số AI và chỉnh màu phòng tối.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
