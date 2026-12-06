@@ -1,7 +1,8 @@
 {
-  "name": "react-example",
+  "name": "f-studio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "F-studio — Chinh anh chan dung & chinh mau chuyen nghiep",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
